@@ -1,0 +1,24 @@
+{
+  "name": "prisma-com-db",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "prisma": "^5.15.1"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.15.1"
+  }
+}
